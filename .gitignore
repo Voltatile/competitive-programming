@@ -1,0 +1,26 @@
+# artefak build
+*.exe
+*.bin
+*.o
+*.out
+*.obj
+*.pdb
+
+# metadata ekstensi CPH (testcase lokal)
+.cph/
+
+# cache cpt yang bisa dibuat ulang lewat `cpt sync`
+.cptrack/problems.json
+.cptrack/candidates.json
+.cptrack/daily/
+
+# editor/IDE & environment
+.vs/
+.vscode/
+.idea/
+.venv/
+__pycache__/
+.env
+*.log
+.DS_Store
+Thumbs.db

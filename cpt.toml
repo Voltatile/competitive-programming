@@ -1,0 +1,30 @@
+[user]
+cf_handle  = "nocireka5"
+tlx_handle = ""
+languages  = ["cpp", "py"]
+
+[analysis]
+recent_window = 30
+min_attempts  = 5
+cache_days    = 7
+
+[daily]
+count         = 3
+warmup_delta  = -100
+target_delta  = 0
+stretch_delta = 200
+candidate_pool = 15
+
+[focus]
+active = ""
+until  = ""
+style  = "weighted"
+match  = "any"
+
+[ai]
+mode  = "agent-file"
+agent = "claude"
+
+[git]
+auto_commit = false
+commit_message = "solve: {platform} {id} ({rating})"
