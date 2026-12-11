@@ -65,12 +65,8 @@ cp/                         ← folder kerja CP milikmu (repo git)
 │   └── 1951B.cpp
 ├── tlx/                    ← solusi TLX
 │   └── <slug-soal>.cpp
-├── problems/               ← (opsional) isi soal & testcase
-│   └── 1950A/
-│       ├── statement.md
-│       └── tests/
-│           ├── 1.in
-│           └── 1.out
+├── contests/               ← solusi kontes non-platform
+├── leetcode/               ← solusi LeetCode
 └── .cptrack/               ← data internal cpt
     ├── solved.jsonl        ← riwayat soal selesai (sumber kebenaran)
     ├── attempts.jsonl      ← riwayat submission dari API
@@ -84,9 +80,12 @@ cp/                         ← folder kerja CP milikmu (repo git)
 
 **Folder di luar aturan `cf/` & `tlx/`** (tidak dipindai `cpt`):
 
-- `contests/` — solusi kontes non-platform (Schematics, CPC, Gemagema, Gunadarma, Anforcom, Match).
-- `leetcode/` — repo git sendiri, tidak disentuh.
-- `scratch/` — coretan, template lama, dan karantina artefak build (`.exe`/`.bin`) yang belum dihapus.
+- `contests/` — solusi kontes non-platform (Schematics, CPC16, Gemagema, Gunadarma, Anforcom, Match).
+- `leetcode/` — solusi LeetCode, penamaan bebas.
+
+**Folder opsional** (tidak ada di repo sampai dibutuhkan): `problems/<id>/` untuk `statement.md` dan `tests/` (`1.in`, `1.out`). Buat manual atau biarkan `cpt` membuatnya saat `cpt test` / `cpt hint` dipakai.
+
+**Tidak ikut ke git** (lihat `.gitignore`): artefak build (`*.exe`, `*.bin`), `.cph/`, cache `.cptrack/problems.json`, `.cptrack/candidates.json`, `.cptrack/daily/`, `.vscode/`, `.venv/`.
 
 **Aturan penamaan file solusi:**
 
