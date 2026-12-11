@@ -24,3 +24,8 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
+
+# data lokal
+today/
+.cptrack/*
+!.cptrack/.gitkeep
